@@ -8,6 +8,6 @@ Computer science at the University of Vermont. B.S. expected 2027, then an M.S. 
 4. **[Kabu](https://github.com/HoldenRichard/Kabu)**. An iPhone app that teaches stock market basics through 25 free lessons. I'm the only developer, and I built it with AI coding agents. Submitted to the App Store in August 2026.
 5. **[Stir](https://stir.ink)**. Draw with ink on water, in your browser.
 
-My paper, [Governance Without Authorship](https://arxiv.org/abs/2612.11807), is a case study of 628 logged problems from building Kabu with AI agents. It's an arXiv preprint, under review at the AGENT'27 workshop.
+My paper, [Governance Without Authorship](https://arxiv.org/abs/2612.11807), is a case study of 628 logged problems from building Kabu with AI agents. It's an arXiv preprint.
 
 [Portfolio](https://www.holdenrichard.com/) · [Resume](https://www.holdenrichard.com/resume) · [LinkedIn](https://linkedin.com/in/holden-richard) · [Email](mailto:hgrichar@uvm.edu)
